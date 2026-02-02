@@ -1,38 +1,59 @@
-.App {
+.container {
+  margin: 300px;
   text-align: center;
-}
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+  .btnContainer {
+    button {
+      padding: 10px;
+      background-color: burlywood;
+      border-radius: 12px;
+      margin: 4px;
+      cursor: grabbing;
+    }
   }
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.toast-container {
+  position: fixed;
+  top: 0.5rem;
+  right: 0.5rem;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.toast {
+  background-color: beige;
+  width: 12rem;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  position: relative;
+  animation: slide 1s 1;
+  margin: 0.5rem;
+  span {
+    position: absolute;
+    right: 1rem; 
+    font-size: 1rem;
+    cursor: pointer;
   }
-  to {
-    transform: rotate(360deg);
+}
+
+.success{
+  background-color: green;
+}
+
+.info{
+  background-color: blue;
+}
+
+.warning{
+  background-color: yellow;
+}
+
+.error {
+  background-color: red;
+}
+
+@keyframes slide {
+
+  0%{
+    transform: translateX(100%);
   }
 }
